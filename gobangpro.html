@@ -1,35 +1,39 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gỡ Băng Pro — Hỗ trợ / Support</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; color: #1d1d1f; background: #f5f5f7; margin: 0; padding: 24px 16px; }
-    main { max-width: 760px; margin: 0 auto; background: #ffffff; border-radius: 16px; padding: 32px 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
-    h1 { font-size: 28px; margin: 0 0 8px; color: #1e3a8a; }
-    h2 { font-size: 19px; margin: 28px 0 10px; border-bottom: 1px solid #e5e5ea; padding-bottom: 6px; }
-    p, li { color: #3a3a3c; }
-    .badge { display: inline-block; background: #dbeafe; color: #1e40af; font-size: 13px; font-weight: 600; padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; }
-    a { color: #0071e3; text-decoration: none; }
-    footer { margin-top: 32px; font-size: 13px; color: #6e6e73; }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gỡ Băng Pro (GoBang Pro: Audio to Text) — Support</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <span class="badge">iOS App · v1.0</span>
-    <h1>Gỡ Băng Pro · Support</h1>
-    <p>Ứng dụng chuyển đổi giọng nói, tệp âm thanh và video tiếng Việt thành văn bản chuẩn hóa và phụ đề .SRT với bộ lọc ngữ cảnh tiếng Việt.</p>
-    <h2>1. Tính năng chính</h2>
-    <ul>
-      <li>Hỗ trợ nhập MP3, M4A, WAV, MP4, MOV hoặc ghi âm trực tiếp 16 kHz.</li>
-      <li>Phân loại ngữ cảnh tự động (Văn xuôi, Phỏng vấn, Nhạc, Thơ) và hậu kỳ chuẩn hóa tiếng Việt với hơn 580 cặp từ điển.</li>
-      <li>Xuất nhanh văn bản .TXT, phụ đề .SRT hoặc sao chép một chạm.</li>
-    </ul>
-    <h2>2. Liên hệ hỗ trợ (Contact Support)</h2>
-    <p>Email hỗ trợ kỹ thuật: <a href="mailto:phamngocduyen3010@gmail.com">phamngocduyen3010@gmail.com</a></p>
-    <p><a href="gobangpro-privacy.html">Chính sách Quyền riêng tư (Privacy Policy)</a></p>
-    <footer>© 2026 Gỡ Băng Pro · vn.gobangpro.app</footer>
+  <main class="container">
+    <a class="nav-back" href="index.html">← Danh sách ứng dụng / All Apps</a>
+
+    <header class="hero">
+      <span class="badge">vn.gobangpro.app</span>
+      <h1>Gỡ Băng Pro — Hỗ trợ / Support</h1>
+      <p class="muted">Năng suất · Xử lý âm thanh Offline · Productivity · On-Device Audio</p>
+      <p>Tách giọng nói khỏi tạp âm/nhạc nền bằng lõi C11 và chuyển âm thanh tiếng Việt thành văn bản & phụ đề SRT ngay trên iPhone.</p>
+      <p class="muted">C11 vocal isolation and on-device Vietnamese speech-to-text transcription with SRT subtitle export.</p>
+      <p><a class="btn-outline" href="gobangpro-privacy.html">Xem Chính sách Quyền riêng tư / Privacy Policy →</a></p>
+    </header>
+
+    <section class="section-box">
+      <h2>Tiếng Việt — Câu hỏi thường gặp &amp; Liên hệ</h2>
+      <ul><li><strong>File ghi âm của tôi có bị gửi lên server bên thứ ba không?</strong><br>Không. Bộ lọc nhiễu và tách giọng C11 chạy trực tiếp trên iPhone; nhận dạng giọng nói dùng trực tiếp SFSpeechRecognizer của Apple.</li><li><strong>Tôi có thể thêm từ điển chuyên ngành riêng không?</strong><br>Có. Bạn có thể nhập nhanh tệp JSON từ điển ngay trong mục Từ điển của ứng dụng.</li></ul>
+      <p>Nếu cần hỗ trợ kỹ thuật hoặc góp ý, vui lòng gửi email về <a href="mailto:phamngocduyen3010@gmail.com">phamngocduyen3010@gmail.com</a> (ghi rõ tên ứng dụng và phiên bản iOS).</p>
+    </section>
+
+    <section class="section-box">
+      <h2>English — FAQ &amp; Contact</h2>
+      <ul><li><strong>Are my audio recordings uploaded to third-party servers?</strong><br>No. C11 noise reduction and vocal separation run locally on your iPhone, and transcription uses Apple's SFSpeechRecognizer.</li><li><strong>Can I add custom terminology?</strong><br>Yes. You can import a custom JSON dictionary directly in the Dictionary tab.</li></ul>
+      <p>For bug reports or technical support, email <a href="mailto:phamngocduyen3010@gmail.com">phamngocduyen3010@gmail.com</a> with the app name and your iOS version.</p>
+    </section>
+
+    <footer>
+      &copy; 2026 Phạm Ngọc Duyên · <a href="gobangpro-privacy.html">Privacy Policy</a> · <a href="index.html">Home</a>
+    </footer>
   </main>
 </body>
 </html>
